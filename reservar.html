@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reservar hora | Salón Solo Para Ti</title>
+<meta name="description" content="Reserva tu hora en Salón Solo Para Ti, Villa Alemana o San Felipe. Elige servicio, fecha y bloque horario, y confirma por WhatsApp con tu código de oferta web.">
+<meta name="claude:search" content="Sitio web de un centro de estética y belleza con ofertas relámpago con contador regresivo, servicios por categoría con precios desde, catálogo de productos capilares con filtros, academia de cursos y formulario de reserva que abre WhatsApp. Estilo crema rosado con títulos vino y filetes dorados.">
+<meta name="theme-color" content="#FBF5F2">
+<link rel="canonical" href="https://[DOMINIO]/reservar.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:site_name" content="Salón Solo Para Ti">
+<meta property="og:title" content="Reservar hora | Salón Solo Para Ti">
+<meta property="og:description" content="Reserva tu hora en Salón Solo Para Ti, Villa Alemana o San Felipe. Elige servicio, fecha y bloque horario, y confirma por WhatsApp con tu código de oferta web.">
+<meta property="og:image" content="https://[DOMINIO]/img/logo/og.jpg">
+<meta property="og:url" content="https://[DOMINIO]/reservar.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/logo/favicon.png">
+<link rel="apple-touch-icon" href="img/logo/emblema-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BeautySalon", "@id": "https://[DOMINIO]/#villa-alemana", "name": "Salón Solo Para Ti Villa Alemana", "url": "https://[DOMINIO]/", "image": "https://[DOMINIO]/img/logo/og.jpg", "telephone": "+56955324338", "priceRange": "$$", "sameAs": ["https://www.instagram.com/salon.soloparati/"], "founder": {"@type": "Person", "name": "Yesenia Solange López Mancilla"}, "address": {"@type": "PostalAddress", "streetAddress": "[DIRECCIÓN]", "addressLocality": "Villa Alemana", "addressRegion": "Valparaíso", "addressCountry": "CL"}, "openingHours": "[HORARIO]"}, {"@type": "BeautySalon", "@id": "https://[DOMINIO]/#san-felipe", "name": "Salón Solo Para Ti San Felipe", "url": "https://[DOMINIO]/", "image": "https://[DOMINIO]/img/logo/og.jpg", "telephone": "+56955324338", "priceRange": "$$", "sameAs": ["https://www.instagram.com/salon.soloparati/"], "founder": {"@type": "Person", "name": "Yesenia Solange López Mancilla"}, "address": {"@type": "PostalAddress", "streetAddress": "[DIRECCIÓN]", "addressLocality": "San Felipe", "addressRegion": "Valparaíso", "addressCountry": "CL"}, "openingHours": "[HORARIO]"}]}</script>
+</head>
+<body data-page="reservar">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="hdr" id="hdr"></header>
+<main id="main">
+
+<section class="phead"><div class="wrap"><span class="script">Agenda</span><h1>Reserva tu hora</h1><p class="lead">Completa tus datos y te llevamos a WhatsApp con el mensaje listo. Confirmamos tu hora por ahí.</p></div></section>
+<section class="sec" style="padding-top:28px">
+ <div class="wrap reserva-grid">
+  <div>
+   <p class="oferta-sel" id="agenda-externa" hidden><span>También puedes reservar directo en nuestra agenda online.</span><a class="btn sm" href="#">Abrir agenda online</a></p>
+   <form class="form" id="reserva" novalidate>
+    <div class="oferta-sel" id="oferta-box" hidden><div id="oferta-txt" style="display:grid;gap:4px"></div><button type="button" id="quitar-oferta">Quitar oferta</button></div>
+    <input type="hidden" name="codigo" id="codigo">
+    <div class="campo"><label for="sucursal">Sucursal</label><select id="sucursal" name="sucursal" required aria-describedby="e-sucursal"></select><p class="err" id="e-sucursal"></p></div>
+    <div class="dos">
+     <div class="campo"><label for="categoria">Categoría</label><select id="categoria" name="categoria" required aria-describedby="e-categoria"></select><p class="err" id="e-categoria"></p></div>
+     <div class="campo"><label for="servicio">Servicio</label><select id="servicio" name="servicio" required aria-describedby="e-servicio"></select><p class="err" id="e-servicio"></p></div>
+    </div>
+    <div class="campo"><label for="fecha">Fecha preferida</label><input type="date" id="fecha" name="fecha" required aria-describedby="e-fecha"><p class="err" id="e-fecha"></p></div>
+    <fieldset class="campo" aria-describedby="e-bloque"><legend>Bloque horario</legend><div class="bloques"><label><input type="radio" name="bloque" value="Mañana" required>Mañana</label><label><input type="radio" name="bloque" value="Tarde">Tarde</label></div><p class="err" id="e-bloque"></p></fieldset>
+    <div class="dos">
+     <div class="campo"><label for="nombre">Nombre</label><input id="nombre" name="nombre" autocomplete="name" required aria-describedby="e-nombre"><p class="err" id="e-nombre"></p></div>
+     <div class="campo"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="+56 9 1234 5678" required aria-describedby="e-telefono"><p class="err" id="e-telefono"></p></div>
+    </div>
+    <p class="err" id="form-err" role="alert"></p>
+    <button class="btn" type="submit">Enviar reserva por WhatsApp</button>
+    <p class="oferta-sel" id="ok" hidden role="status"><span>Abrimos WhatsApp con tu reserva. Si no se abrió, <a href="#">toca aquí</a>.</span></p>
+   </form>
+  </div>
+  <aside class="aside">
+   <h2 style="font-size:26px">Cómo funciona</h2>
+   <ol style="margin:0;padding-left:20px;display:grid;gap:8px"><li>Elige sucursal, servicio, fecha y bloque.</li><li>Se abre WhatsApp con tu mensaje listo.</li><li>Lo envías y te confirmamos la hora.</li></ol>
+   <p class="nota">Las ofertas web valen solo reservando desde este sitio y mientras queden cupos. Incluye el código de la oferta en tu mensaje.</p>
+  </aside>
+ </div>
+</section>
+</main>
+<div id="ft"></div>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+<script src="js/ofertas.js"></script>
+<script src="js/reserva.js"></script>
+</body>
+</html>

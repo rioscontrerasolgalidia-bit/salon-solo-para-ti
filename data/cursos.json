@@ -1,0 +1,32 @@
+[
+  {
+    "id": "epilacion",
+    "nombre": "Curso de Epilación y Depilación",
+    "tipo": "Curso presencial",
+    "resumen": "Formación práctica para empezar a trabajar con cera y emprender con tu propio servicio.",
+    "datos": ["4 semanas", "Grupos de 6 alumnas", "Práctica en modelo real", "Materiales incluidos"],
+    "malla": ["Fundamentos", "Técnicas con cera", "Depilación facial y corporal", "Emprendimiento", "Costos y ventas"],
+    "precio": null,
+    "imagen": null
+  },
+  {
+    "id": "salones",
+    "nombre": "Capacitaciones para salones a domicilio",
+    "tipo": "En tu salón",
+    "resumen": "Vamos a tu salón y capacitamos a tu equipo en las técnicas que más se venden.",
+    "datos": ["Colorimetría", "Balayage", "Lifting", "Epilación con cera", "Tratamientos capilares"],
+    "malla": ["Cálculo de costos", "Estrategias de venta", "Organización de agenda"],
+    "precio": null,
+    "imagen": null
+  },
+  {
+    "id": "masterclass",
+    "nombre": "Masterclass",
+    "tipo": "Sesión intensiva",
+    "resumen": "Clases intensivas con Yesenia sobre técnicas específicas. Consulta por la próxima fecha y el tema.",
+    "datos": ["Fecha por confirmar"],
+    "malla": [],
+    "precio": null,
+    "imagen": null
+  }
+]

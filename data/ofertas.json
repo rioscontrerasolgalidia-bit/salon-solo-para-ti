@@ -1,0 +1,41 @@
+[
+  {
+    "id": "laser-rostro",
+    "servicio": "Depilación láser Triláser rostro, 6 sesiones por zona",
+    "categoria": "depilacion",
+    "precioNormal": null,
+    "precioWeb": 99000,
+    "inicio": "2026-12-01T00:00:00-03:00",
+    "fin": "2026-12-31T23:59:00-03:00",
+    "cupos": null,
+    "sucursal": "Ambas",
+    "codigo": "WEB-LASER-ROSTRO",
+    "imagen": "img/galeria/depilacion-laser.webp"
+  },
+  {
+    "id": "laser-amiga",
+    "servicio": "Láser \"Para ti y una amiga\": 6 zonas, 6 sesiones por zona",
+    "categoria": "depilacion",
+    "precioNormal": null,
+    "precioWeb": 399000,
+    "inicio": "2026-12-01T00:00:00-03:00",
+    "fin": "2026-12-31T23:59:00-03:00",
+    "cupos": null,
+    "sucursal": "Ambas",
+    "codigo": "WEB-LASER-AMIGA",
+    "imagen": null
+  },
+  {
+    "id": "balayage",
+    "servicio": "Balayage",
+    "categoria": "cabello",
+    "precioNormal": null,
+    "precioWeb": null,
+    "inicio": "2026-12-01T00:00:00-03:00",
+    "fin": "2026-12-20T23:59:00-03:00",
+    "cupos": null,
+    "sucursal": "Villa Alemana",
+    "codigo": "WEB-BALAYAGE",
+    "imagen": "img/galeria/balayage-ondas.webp"
+  }
+]

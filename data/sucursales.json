@@ -1,0 +1,22 @@
+[
+  {
+    "id": "villa-alemana",
+    "nombre": "Villa Alemana",
+    "direccion": "[DIRECCIÓN]",
+    "comuna": "Villa Alemana",
+    "region": "Valparaíso",
+    "horario": "[HORARIO]",
+    "whatsapp": "56955324338",
+    "mapa": "Villa Alemana, Región de Valparaíso, Chile"
+  },
+  {
+    "id": "san-felipe",
+    "nombre": "San Felipe",
+    "direccion": "[DIRECCIÓN]",
+    "comuna": "San Felipe",
+    "region": "Valparaíso",
+    "horario": "[HORARIO]",
+    "whatsapp": "56955324338",
+    "mapa": "San Felipe, Región de Valparaíso, Chile"
+  }
+]

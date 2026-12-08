@@ -1,0 +1,209 @@
+[
+  {
+    "id": "verb-ghost",
+    "marca": "VERB",
+    "nombre": "Línea Ghost (shampoo, acondicionador y aceite)",
+    "paraQue": "Hidratación liviana que no apelmaza, para cabello fino.",
+    "necesidades": [
+      "hidratacion",
+      "volumen"
+    ],
+    "precio": null,
+    "imagen": "img/productos/verb-ghost.webp"
+  },
+  {
+    "id": "verb-purple",
+    "marca": "VERB",
+    "nombre": "Purple Mask",
+    "paraQue": "Neutraliza tonos amarillos en rubios y canas.",
+    "necesidades": [
+      "color"
+    ],
+    "precio": null,
+    "imagen": "img/productos/verb-purple-mask.webp"
+  },
+  {
+    "id": "verb-hydrating",
+    "marca": "VERB",
+    "nombre": "Hydrating Mask",
+    "paraQue": "Mascarilla de hidratación profunda.",
+    "necesidades": [
+      "hidratacion"
+    ],
+    "precio": null,
+    "imagen": "img/productos/verb-hydrating-mask.webp"
+  },
+  {
+    "id": "verb-leave-in",
+    "marca": "VERB",
+    "nombre": "Leave-in Mist",
+    "paraQue": "Spray sin enjuague que desenreda e hidrata.",
+    "necesidades": [
+      "hidratacion"
+    ],
+    "precio": null,
+    "imagen": "img/productos/verb-leave-in.webp"
+  },
+  {
+    "id": "olaplex-4",
+    "marca": "Olaplex",
+    "nombre": "Nº4 Bond Maintenance Shampoo",
+    "paraQue": "Repara y fortalece la fibra desde el lavado.",
+    "necesidades": [
+      "reparacion"
+    ],
+    "precio": null,
+    "imagen": "img/productos/olaplex-4-5-9.webp"
+  },
+  {
+    "id": "olaplex-5",
+    "marca": "Olaplex",
+    "nombre": "Nº5 Bond Maintenance Conditioner",
+    "paraQue": "Repara, hidrata y suaviza.",
+    "necesidades": [
+      "reparacion",
+      "hidratacion"
+    ],
+    "precio": null,
+    "imagen": "img/productos/olaplex-4-5-9.webp"
+  },
+  {
+    "id": "olaplex-9",
+    "marca": "Olaplex",
+    "nombre": "Nº9 Bond Protector",
+    "paraQue": "Sérum protector sin enjuague con protección térmica.",
+    "necesidades": [
+      "reparacion"
+    ],
+    "precio": null,
+    "imagen": "img/productos/olaplex-9.webp"
+  },
+  {
+    "id": "justk-colour",
+    "marca": "JUSTK",
+    "nombre": "Colour Protect",
+    "paraQue": "Protege y prolonga el color.",
+    "necesidades": [
+      "color"
+    ],
+    "precio": null,
+    "imagen": "img/productos/justk-colour.webp"
+  },
+  {
+    "id": "justk-hairloss",
+    "marca": "JUSTK",
+    "nombre": "Hair Loss Control",
+    "paraQue": "Para cabello con tendencia a la caída.",
+    "necesidades": [
+      "caida"
+    ],
+    "precio": null,
+    "imagen": "img/productos/justk-hairloss.webp"
+  },
+  {
+    "id": "justk-volumizing",
+    "marca": "JUSTK",
+    "nombre": "Volumizing",
+    "paraQue": "Más cuerpo y volumen para cabellos finos.",
+    "necesidades": [
+      "volumen"
+    ],
+    "precio": null,
+    "imagen": "img/productos/justk-volumizing.webp"
+  },
+  {
+    "id": "justk-pack-fino",
+    "marca": "JUSTK",
+    "nombre": "Pack Cabello Fino Volumizing",
+    "paraQue": "Shampoo, acondicionador y crema de peinar. Ideal para cabellos finos que necesitan más volumen.",
+    "necesidades": [
+      "volumen"
+    ],
+    "precio": 30000,
+    "imagen": "img/productos/pack-cabello-fino.webp"
+  },
+  {
+    "id": "justk-purifying",
+    "marca": "JUSTK",
+    "nombre": "Purifying",
+    "paraQue": "Con árbol de té y romero, para cuero cabelludo graso.",
+    "necesidades": [],
+    "precio": null,
+    "imagen": "img/productos/justk-purifying.webp"
+  },
+  {
+    "id": "justk-curl",
+    "marca": "JUSTK",
+    "nombre": "Curl & Shine",
+    "paraQue": "Define rizos y ondas con brillo.",
+    "necesidades": [
+      "rizos"
+    ],
+    "precio": null,
+    "imagen": "img/productos/justk-curl.webp"
+  },
+  {
+    "id": "justk-repairing",
+    "marca": "JUSTK",
+    "nombre": "Repairing",
+    "paraQue": "Para cabello dañado o procesado.",
+    "necesidades": [
+      "reparacion"
+    ],
+    "precio": null,
+    "imagen": "img/productos/justk-repairing.webp"
+  },
+  {
+    "id": "justk-nourishing",
+    "marca": "JUSTK",
+    "nombre": "Nourishing",
+    "paraQue": "Nutrición para cabello seco.",
+    "necesidades": [
+      "hidratacion"
+    ],
+    "precio": null,
+    "imagen": "img/productos/justk-nourishing.webp"
+  },
+  {
+    "id": "epoch",
+    "marca": "Epoch",
+    "nombre": "Epoch",
+    "paraQue": "Consulta en el salón la línea disponible.",
+    "necesidades": [],
+    "precio": null,
+    "imagen": "img/productos/epoch.webp"
+  },
+  {
+    "id": "cebolla",
+    "marca": "Línea de cebolla",
+    "nombre": "Shampoo y crema de cebolla",
+    "paraQue": "Anticaída: fortalece el cabello.",
+    "necesidades": [
+      "caida"
+    ],
+    "precio": null,
+    "imagen": "img/productos/cebolla.webp"
+  },
+  {
+    "id": "botox-capilar",
+    "marca": "Botox capilar",
+    "nombre": "Botox capilar",
+    "paraQue": "Tratamiento reconstructor para cabello dañado.",
+    "necesidades": [
+      "reparacion"
+    ],
+    "precio": null,
+    "imagen": "img/productos/botox.webp"
+  },
+  {
+    "id": "h2o",
+    "marca": "H2O",
+    "nombre": "H2O Hair Smooth",
+    "paraQue": "Alisa y controla el frizz.",
+    "necesidades": [
+      "hidratacion"
+    ],
+    "precio": null,
+    "imagen": "img/productos/h2o.webp"
+  }
+]

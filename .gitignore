@@ -1,0 +1,27 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Dependencias y builds (por si se agregan herramientas más adelante)
+node_modules/
+dist/
+.cache/
+
+# Despliegue
+.netlify/
+.vercel/
+
+# Variables de entorno y secretos
+.env
+.env.*
+
+# Registros
+*.log
+npm-debug.log*
