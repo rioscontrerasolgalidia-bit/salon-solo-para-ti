@@ -25,3 +25,6 @@ dist/
 # Registros
 *.log
 npm-debug.log*
+
+# Paquetes para compartir
+*.zip
