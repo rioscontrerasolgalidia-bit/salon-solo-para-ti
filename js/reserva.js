@@ -19,7 +19,7 @@ f.fecha.min = hoy.toISOString().slice(0, 10);
 
 const fillServ = (catId, servId) => {
   const c = cats.find(x => x.id === catId);
-  f.servicio.innerHTML = '<option value="">Elige un servicio</option>' + (c ? c.servicios.map(s => `<option value="${esc(s.id)}">${esc(s.nombre)}${s.precioDesde ? ' (desde ' + clp(s.precioDesde) + ')' : ''}</option>`).join('') : '');
+  f.servicio.innerHTML = '<option value="">Elige un servicio</option>' + (c ? c.servicios.map(s => `<option value="${esc(s.id)}">${esc(s.nombre)}</option>`).join('') : '');
   f.servicio.disabled = !c;
   if (servId) f.servicio.value = servId;
 };
@@ -27,7 +27,7 @@ const showOferta = () => {
   const b = $('#oferta-box');
   if (!oferta) { b.hidden = true; f.codigo.value = ''; return; }
   b.hidden = false;
-  $('#oferta-txt').innerHTML = `<b>Oferta web: ${esc(oferta.servicio)}</b><span>Precio web ${clp(oferta.precioWeb)} · Código <strong>${esc(oferta.codigo)}</strong></span>`;
+  $('#oferta-txt').innerHTML = `<b>Oferta web: ${esc(oferta.nombre)}</b><span>${esc((oferta.serviciosIncluidos || []).join(' + '))}</span><span>Precio oferta ${clp(oferta.precioOferta)} · Código <strong>${esc(oferta.codigo)}</strong></span>`;
   f.codigo.value = oferta.codigo;
 };
 
@@ -44,9 +44,8 @@ function applyHash() {
   if (h.startsWith('oferta-')) {
     oferta = ofertas.find(o => o.id === h.slice(7)) || null;
     if (oferta) {
-      const cat = cats.find(c => c.id === oferta.categoria);
-      const serv = cat?.servicios.find(s => oferta.servicio.toLowerCase().includes(s.nombre.toLowerCase().replace(/"/g, '')) || s.id === oferta.id);
-      if (cat) { f.categoria.value = cat.id; fillServ(cat.id, serv?.id); }
+      /* si el id de la oferta coincide con un servicio, se preselecciona */
+      for (const c of cats) { const s = c.servicios.find(x => x.id === oferta.id); if (s) { f.categoria.value = c.id; fillServ(c.id, s.id); break; } }
       if (oferta.sucursal && oferta.sucursal !== 'Ambas') f.sucursal.value = oferta.sucursal;
     }
   } else if (h.startsWith('servicio-')) {
@@ -62,8 +61,8 @@ $('#quitar-oferta').addEventListener('click', () => { oferta = null; showOferta(
 /* validación */
 const rules = {
   sucursal: v => v ? '' : 'Elige una sucursal.',
-  categoria: v => v ? '' : 'Elige una categoría.',
-  servicio: v => v ? '' : 'Elige un servicio.',
+  categoria: v => (v || oferta) ? '' : 'Elige una categoría.',
+  servicio: v => (v || oferta) ? '' : 'Elige un servicio.',
   fecha: v => !v ? 'Elige una fecha.' : (v < f.fecha.min ? 'La fecha no puede ser anterior a hoy.' : ''),
   bloque: v => v ? '' : 'Elige mañana o tarde.',
   nombre: v => v.trim().length >= 2 ? '' : 'Escribe tu nombre.',
@@ -83,13 +82,15 @@ form.addEventListener('submit', e => {
   const bad = Object.keys(rules).filter(k => !check(k));
   if (bad.length) { (bad[0] === 'bloque' ? form.querySelector('[name=bloque]') : f[bad[0]]).focus(); return; }
   const cat = cats.find(c => c.id === f.categoria.value);
-  const serv = cat.servicios.find(s => s.id === f.servicio.value);
+  const serv = cat?.servicios.find(s => s.id === f.servicio.value);
+  const que = oferta ? `el pack "${oferta.nombre}"` : serv.nombre;
   const fecha = new Date(f.fecha.value + 'T12:00:00').toLocaleDateString('es-CL', { weekday: 'long', day: 'numeric', month: 'long' });
   const lineas = [
-    `Hola, quiero reservar ${serv.nombre} en ${f.sucursal.value}${oferta ? ` con la oferta web ${oferta.codigo}` : ''}.`,
+    `Hola, quiero reservar ${que} en ${f.sucursal.value}${oferta ? ` con la oferta web ${oferta.codigo}` : ''}.`,
     '',
-    `• Servicio: ${cat.nombre} / ${serv.nombre}`,
-    oferta ? `• Oferta web: ${oferta.codigo} (${clp(oferta.precioWeb)})` : null,
+    oferta ? `• Oferta web: ${oferta.nombre} · código ${oferta.codigo} (${clp(oferta.precioOferta)})` : null,
+    oferta ? `• Incluye: ${(oferta.serviciosIncluidos || []).join(', ')}` : null,
+    serv ? `• Servicio: ${cat.nombre} / ${serv.nombre}` : null,
     `• Sucursal: ${f.sucursal.value}`,
     `• Fecha preferida: ${fecha}`,
     `• Bloque: ${f.bloque.value}`,

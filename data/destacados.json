@@ -1,0 +1,42 @@
+[
+  {
+    "titulo": "Micropigmentación",
+    "subtitulo": "Cejas y labios",
+    "beneficio": "Cejas y labios con color natural y duradero.",
+    "imagen": "img/galeria/cejas-pestanas.webp",
+    "servicio": "Micropigmentación de cejas y labios",
+    "enlace": null
+  },
+  {
+    "titulo": "Epilación con cera",
+    "subtitulo": "Todas las zonas",
+    "beneficio": "Piel suave con técnica profesional.",
+    "imagen": null,
+    "servicio": "Epilación con cera",
+    "enlace": null
+  },
+  {
+    "titulo": "Depilación láser Triláser",
+    "subtitulo": "Sin dolor",
+    "beneficio": "Depilación duradera, 6 sesiones por zona.",
+    "imagen": "img/galeria/depilacion-laser.webp",
+    "servicio": "Depilación láser Triláser",
+    "enlace": null
+  },
+  {
+    "titulo": "Hidratación de cabello",
+    "subtitulo": "Rituales capilares",
+    "beneficio": "Cabello suave, con brillo y sin frizz.",
+    "imagen": "img/galeria/brillo.webp",
+    "servicio": "Hidratación de cabello",
+    "enlace": null
+  },
+  {
+    "titulo": "Masterclass",
+    "subtitulo": "Academia Solo Para Ti",
+    "beneficio": "Aprende técnicas profesionales con Yesenia.",
+    "imagen": null,
+    "servicio": null,
+    "enlace": "academia.html#avanzada"
+  }
+]

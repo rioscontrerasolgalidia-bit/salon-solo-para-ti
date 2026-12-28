@@ -1,0 +1,1 @@
+Coloca aquí las fotos de los artículos y escribe su ruta en data/articulos.json.

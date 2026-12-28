@@ -1,65 +1,102 @@
 # Sitio web Salón Solo Para Ti
 
-Sitio estático en HTML, CSS y JavaScript puros. No necesita instalación ni paso de build: se sube la carpeta tal cual.
+Sitio estático en HTML, CSS y JavaScript puros. No necesita instalación ni paso de build: se sube la carpeta tal cual (GitHub Pages, Netlify, Vercel o un hosting común).
 
 ## Estructura
 
 ```
-index.html       Inicio: hero, ofertas relámpago, servicios, galería, sobre Yesenia, sucursales
-catalogo.html    Catálogo de productos con filtros y Gift Card
-academia.html    Cursos y capacitaciones
+index.html       Inicio: portada, ofertas, destacados, círculos, "Quiero…", servicios, marcas,
+                 ¿para quién?, galería, sobre Yesenia, equipo, consejos, preguntas, sucursales
+catalogo.html    Tienda de productos con filtros, orden, pago con Mercado Pago y Gift Card
+academia.html    Próxima masterclass, promociones, certificación y formación avanzada
 reservar.html    Formulario de reserva (abre WhatsApp)
+articulo.html    Página de cada consejo (articulo.html?a=<id>)
 css/styles.css   Todos los estilos
-js/config.js     WhatsApp, Instagram y sistema de reservas  <- configuración
-js/main.js       Menú, footer, servicios, galería, sucursales, catálogo, academia
-js/ofertas.js    Ofertas relámpago y contador
+js/config.js     WhatsApp, Instagram, reservas y pagos   <- configuración
+js/main.js       Header, menú móvil, anuncios, footer, barra inferior, galería, sucursales
+js/carrusel.js   Carrusel único para todo el sitio
+js/inicio.js     Secciones de la página principal
+js/ofertas.js    Ofertas relámpago (packs) y contador
+js/tienda.js     Tienda y función de compra
+js/academia.js   Cursos y promociones de la academia
+js/articulo.js   Página de artículo
+js/decor.js      Movimiento suave de la hoja de helecho
 js/reserva.js    Validación del formulario y mensaje de WhatsApp
 data/*.json      Todo el contenido editable
-img/logo  img/galeria  img/productos  img/equipo
+img/             logo, portada, video, galeria, productos, equipo, marcas, academia/promos,
+                 articulos, decoracion
 ```
 
 ## Marcadores pendientes
 
-Busca en todo el proyecto estos textos y reemplázalos:
+Busca estos textos en todo el proyecto y reemplázalos cuando tengas la información:
 
-- `[DIRECCIÓN]` y `[HORARIO]`: en `data/sucursales.json`, y también en el bloque `schema.org` dentro del `<head>` de cada página HTML.
 - `[PRECIO]`: en los JSON aparece como `null`. Escribe el número sin puntos ni signo (ej. `25000`) y el sitio muestra `$25.000`.
-- `[DOMINIO]`: en el `<head>` de cada página (canonical, Open Graph y schema). Cámbialo por tu dominio real, por ejemplo `soloparati.cl`.
+- `[DIRECCIÓN]` y `[HORARIO]`: en `data/sucursales.json` y en el bloque `schema.org` del `<head>` de cada página.
+- `[FECHA]`, `[NOMBRE]`, `[BIOGRAFÍA]`, `[ESPECIALIDAD]`, `[SUCURSAL]`, `[DÍAS]`, `[DISPONIBILIDAD]`, `[RESPUESTA]`, `[CONTENIDO]`, `[RESUMEN]`: en los JSON de la academia, el equipo, las preguntas y los artículos.
+- `[FOTO]` / `[IMAGEN]`: aparecen en pantalla donde falta una foto. Se reemplazan escribiendo la ruta de la imagen en el JSON (campo `imagen` o `foto`).
+- `[DOMINIO]`: en el `<head>` de cada página (canonical, Open Graph y schema). Cámbialo por tu dominio real.
 
-## Editar ofertas relámpago (`data/ofertas.json`)
+## Activar o desactivar secciones (`data/config.json`)
+
+En `"secciones"`, cambia `true` por `false` para ocultar cualquier bloque:
+
+```
+barraAnuncios, portada, ofertas, destacados, circulos, quiero, servicios, marcas, paraQuien,
+galeria, sobre, equipo, articulos, preguntas, sucursales, ventanita, barraInferior,
+giftCard, academiaBanner, academiaPromos, certificacion, formacionAvanzada
+```
+
+En el mismo archivo se editan:
+- `portada`: título, subtítulo, video e imágenes de fondo.
+- `anuncios`: mensajes de la barra superior que se desplaza.
+- `proximaMasterclass`: fecha del banner de la academia, por ejemplo `"15 de marzo"`.
+- `ventanita`: texto y segundos de espera de la notificación de ofertas.
+- `paraQuien`: la lista "¿Para quién es Solo Para Ti?".
+- `categoriasTienda`: título y frase del banner de la tienda para cada necesidad.
+
+## Portada con video
+
+1. Guarda el video como `img/video/hero.mp4`: horizontal, sin sonido, de 10 a 20 segundos y **menos de 5 MB**.
+2. Listo: se activa solo. Mientras no exista, se muestra la foto de `img/portada/`, que también sirve de imagen de póster.
+3. El video no se carga si la usuaria tiene activado "reducir movimiento" o el modo de ahorro de datos.
+
+Para comprimirlo: `ffmpeg -i original.mov -an -vf "scale=1280:-2" -c:v libx264 -crf 28 -preset slow -movflags +faststart hero.mp4`
+
+## Ofertas relámpago (`data/ofertas.json`)
+
+Cada oferta es un pack de servicios:
 
 ```json
 {
-  "id": "laser-rostro",                       // único, sin espacios ni tildes
-  "servicio": "Depilación láser rostro",      // texto de la tarjeta
-  "categoria": "depilacion",                  // id de la categoría en servicios.json
-  "precioNormal": 120000,                     // se muestra tachado (null = [PRECIO])
-  "precioWeb": 99000,                         // precio solo web
-  "inicio": "2026-12-01T00:00:00-03:00",      // desde cuándo se ve
-  "fin": "2026-12-31T23:59:00-03:00",         // el contador cuenta hasta aquí
-  "cupos": 5,                                 // null = "Cupos limitados"; 0 = se oculta
-  "sucursal": "Ambas",                        // "Villa Alemana", "San Felipe" o "Ambas"
-  "codigo": "WEB-LASER-ROSTRO",               // va en el mensaje de WhatsApp
-  "imagen": "img/galeria/depilacion-laser.webp"  // o null
+  "id": "pack-mirada-cabello",                 // único, sin espacios ni tildes
+  "nombre": "Pack mirada y cabello",           // título de la tarjeta
+  "serviciosIncluidos": ["Ondulación de pestañas", "Corte", "Hidratación capilar"],
+  "precioAnterior": 60000,                     // se muestra tachado (null = [PRECIO])
+  "precioOferta": 45000,                       // precio oferta destacado
+  "inicio": "2027-01-01T00:00:00-03:00",       // desde cuándo se ve
+  "fin": "2027-01-31T23:59:00-03:00",          // el contador cuenta hasta aquí
+  "cupos": 5,                                  // null = "Cupos limitados"; 0 = se oculta
+  "sucursal": "Ambas",                         // "Villa Alemana", "San Felipe" o "Ambas"
+  "codigo": "WEB-PACK-MIRADA",                 // va en el mensaje de WhatsApp
+  "imagen": "img/galeria/cejas-pestanas.webp"  // o null para el marcador
 }
 ```
 
-- Las ofertas aparecen solas al llegar `inicio` y desaparecen solas al pasar `fin` o con `cupos: 0`.
+- La etiqueta de descuento (`-25%`) se calcula sola cuando hay precio anterior y precio oferta. Mientras falte uno, muestra `-[X]%`.
+- Las ofertas aparecen al llegar `inicio` y desaparecen solas al pasar `fin` o con `cupos: 0`.
 - Usa `-03:00` en verano y `-04:00` en invierno (hora de Chile).
-- Los cupos no se descuentan solos: actualiza el número a mano cuando confirmes reservas.
-- Si el id de la oferta es igual al id de un servicio de `servicios.json`, el formulario deja ese servicio preseleccionado.
+- Los cupos no se descuentan solos: actualiza el número cuando confirmes reservas.
+- El botón "Reservar con esta oferta" abre WhatsApp con el nombre del pack y su código.
 
-## Editar servicios y precios (`data/servicios.json`)
+## Servicios (`data/servicios.json`, `destacados.json`, `necesidades.json`)
 
-Cada categoría tiene `id`, `nombre`, `imagen` y una lista de `servicios`. Cada servicio:
+- Los servicios **no llevan precio**. Cada uno tiene el botón "Consultar disponibilidad" que abre WhatsApp con el nombre del servicio.
+- `servicios.json`: categorías con `nombre`, `imagen` y su lista de `servicios` (`nombre`, `descripcion`, `detalle` opcional).
+- `destacados.json`: las 5 tarjetas grandes. Si `enlace` tiene valor (como en Masterclass), el botón lleva ahí en vez de a WhatsApp.
+- `necesidades.json`: las pestañas de "Quiero…". `palabra` es la palabra grande que se repite de fondo.
 
-```json
-{ "id": "balayage", "nombre": "Balayage", "descripcion": "Texto corto o null", "precioDesde": 45000, "detalle": null }
-```
-
-`detalle` es una lista opcional de zonas o ítems, por ejemplo las zonas del láser.
-
-## Editar productos (`data/productos.json`)
+## Productos y tienda (`data/productos.json`)
 
 ```json
 {
@@ -67,25 +104,79 @@ Cada categoría tiene `id`, `nombre`, `imagen` y una lista de `servicios`. Cada 
   "marca": "JUSTK",
   "nombre": "Volumizing",
   "paraQue": "Más cuerpo y volumen para cabellos finos.",
-  "necesidades": ["volumen"],       // color, volumen, caida, reparacion, hidratacion, rizos
-  "precio": null,
-  "imagen": "img/productos/justk-volumizing.webp"
+  "necesidades": ["volumen"],        // color, volumen, caida, reparacion, hidratacion, rizos
+  "precio": 18000,                   // null = [PRECIO]
+  "precioAnterior": 24000,           // si es mayor que precio, aparece tachado y "25% OFF"
+  "stock": null,                     // 0 = "Agotado"; null o número = disponible
+  "linkPago": "",                    // link de pago de Mercado Pago (ver abajo)
+  "imagen": "img/productos/justk-volumizing.webp",
+  "imagen2": null,                   // segunda foto al pasar el mouse o tocar
+  "destacado": false,                // aparece primero en "Destacados"
+  "rankingVentas": null,             // 1 = el más vendido, 2 = el segundo…
+  "tipo": "producto",                // "producto" o "kit"
+  "incluye": ["…"]                   // solo para kits
 }
 ```
 
-Los filtros por marca se crean solos con las marcas que existan. Revisa los textos de "para qué sirve": son descripciones generales de cada línea.
+- Filtros de marca: VERB, Olaplex, JUSTK y "Otros" (todas las demás marcas).
+- Al tocar una marca en el carrusel de marcas se abre la tienda filtrada (`catalogo.html?marca=VERB`).
+- Para agregar un producto, copia uno existente, cambia el `id` y los datos, y pon su foto en `img/productos/`.
 
-## Cursos y sucursales
+## Pago con Mercado Pago (links de pago)
 
-- `data/cursos.json`: `nombre`, `tipo`, `resumen`, `datos` (chips), `malla` (lista), `precio`, `imagen`.
-- `data/sucursales.json`: `direccion`, `horario`, `whatsapp` y `mapa` (el texto que busca Google Maps). Con la dirección completa, el mapa apunta a ella automáticamente.
+### Crear un link de pago por producto
+1. Entra a tu cuenta en **mercadopago.cl** (o en la app de Mercado Pago).
+2. Ve a **Cobrar → Link de pago** (en la app: **Cobrar → Link de pago**).
+3. Escribe el nombre del producto y su precio, y desactiva "el cliente elige el monto".
+4. Crea el link y cópialo (empieza con `https://mpago.la/…` o `https://link.mercadopago.cl/…`).
+5. Pégalo en `data/productos.json`, en el campo `linkPago` del producto:
+   ```json
+   "linkPago": "https://mpago.la/2AbCdEf"
+   ```
+6. Guarda y publica. El botón cambia solo de "Pedir por WhatsApp" a **"Comprar ahora"**.
+
+Si cambias el precio de un producto, crea un link nuevo con el precio nuevo y reemplázalo.
+
+### Recibir aviso de cada venta
+Mercado Pago avisa cada pago a tu correo; no hay que programar nada:
+1. En Mercado Pago, entra a **Tu perfil → Notificaciones** (o **Configuración → Notificaciones**).
+2. Activa las notificaciones por **correo** de "Pagos recibidos" o "Ventas", y revisa que el correo de la cuenta sea el que usas.
+3. En la app, activa también las notificaciones push.
+
+Cada aviso muestra qué link se pagó, el monto y los datos del comprador para coordinar el retiro o el envío.
+
+### Pasar a carrito (más adelante)
+Para que una clienta pague varios productos juntos:
+1. En `js/config.js` cambia `pagos: { modo: "link" }` por `pagos: { modo: "carrito" }`. Las tarjetas mostrarán "Agregar al carrito".
+2. Falta completar `Carrito.pagar()` en `js/tienda.js`. Mercado Pago **Checkout Pro** y **Flow** exigen crear el pago desde un servidor con tu clave privada, que nunca debe ir en el sitio. Lo usual es una función serverless (Netlify Functions o Vercel Functions) que recibe el carrito, crea la preferencia de pago y devuelve la URL para redirigir.
+3. Las tarjetas y los filtros no cambian: todo pasa por la función `comprar()`.
+
+## Academia (`data/cursos.json`, `promos-academia.json`)
+
+- `cursos.json`: `seccion` es `"certificacion"` (botón "Consultar ahora") o `"avanzada"` (botón "Reservar mi cupo"). `certificado: true` agrega "Con certificado". Los cursos no llevan precio.
+- `promos-academia.json`: las imágenes del carrusel de promociones. Pon el flyer en `img/academia/promos/` y su ruta en `imagen`. Se muestra completo, sin recortes. `enlace: "whatsapp"` abre WhatsApp con el texto de `mensaje`; también puedes poner otra dirección.
+- El carrusel avanza cada 5 segundos y se pausa al tocarlo o pasar el mouse.
+
+## Equipo, preguntas y consejos
+
+- `equipo.json`: la primera persona aparece destacada (Yesenia). Campos: `nombre`, `cargo`, `foto`, `bio`, `especialidades`, `instagram` (sin @), `disponibilidad`.
+- `preguntas.json`: `pregunta` y `respuesta`. Completa los `[RESPUESTA]`.
+- `articulos.json`: `id` (va en el enlace), `numero` (el número grande), `titulo`, `resumen`, `imagen`, `fecha` y `contenido` (una lista de párrafos).
+
+## Marcas (`data/marcas.json`)
+
+`nombre` y `logo`. Mientras `logo` sea `null`, la marca se muestra escrita con la tipografía del sitio. Para usar el logo oficial, pon el archivo en `img/marcas/` (SVG o PNG con fondo transparente) y escribe su ruta. Usa solo logos que la marca o tu proveedor te hayan entregado para uso comercial.
+
+## Sucursales (`data/sucursales.json`)
+
+`direccion`, `horario`, `whatsapp` y `mapa` (el texto que busca Google Maps). Con la dirección completa, el mapa apunta a ella automáticamente.
 
 ## Fotos
 
-- Agrega fotos en WebP (máx. 1000 px de ancho) en la carpeta que corresponda y escribe su ruta en el JSON.
-- Donde una foto falta (`"imagen": null`), aparece un marcador elegante del mismo tamaño.
-- La galería está en `index.html`, en la sección `id="galeria"`: copia un `<button>` y cambia la foto, el texto alternativo y la etiqueta.
-- La foto de "Sobre Yesenia" es `img/equipo/salon.webp`. Reemplázala por un retrato en alta resolución cuando lo tengas.
+- Usa WebP de máximo 1000 px de ancho (portada: 1920 px). Herramienta gratis: squoosh.app.
+- Donde una foto falta (`null`), aparece un marcador elegante del mismo tamaño.
+- La galería está en `index.html`, sección `id="galeria"`: copia un `<button>` y cambia la foto, el texto alternativo y la etiqueta.
+- La hoja de helecho es `img/decoracion/helecho.svg` (dibujo propio). Si prefieres otra con licencia libre, reemplaza ese archivo con el mismo nombre.
 
 ## WhatsApp, Instagram y agenda (`js/config.js`)
 
@@ -95,11 +186,11 @@ Cambia ahí el número y el Instagram. Para pasar a una agenda real (AgendaPro o
 reservas: { proveedor: "agendapro", urlAgenda: "https://tu-link-de-agendapro" }
 ```
 
-Con eso, todos los botones "Reservar" llevan a la agenda. Para volver a WhatsApp, deja `proveedor: "whatsapp"`.
+Con eso, todos los botones de reserva de servicios llevan a la agenda.
 
 ## Probar en tu computador
 
-Los JSON se cargan con `fetch`, así que el sitio no funciona abriendo el archivo con doble clic. Levanta un servidor local en la carpeta:
+Los JSON se cargan con `fetch`, así que abrir el archivo con doble clic no funciona. Levanta un servidor local en la carpeta:
 
 ```
 python3 -m http.server 8000
@@ -109,8 +200,10 @@ y abre http://localhost:8000
 
 ## Publicar
 
-- **Netlify**: entra a app.netlify.com/drop y arrastra la carpeta completa.
-- **Vercel**: `vercel` desde la carpeta, o importa el repositorio; no requiere configuración.
-- **Hosting común (cPanel)**: sube todo el contenido a `public_html` por el administrador de archivos o FTP.
+El sitio está conectado a GitHub Pages: cada cambio que se sube a la rama `main` se publica solo en
+https://rioscontrerasolgalidia-bit.github.io/salon-solo-para-ti/ en uno o dos minutos.
 
-Después de publicar, reemplaza `[DOMINIO]` y prueba el enlace en el validador de Facebook (Sharing Debugger) y en la Prueba de resultados enriquecidos de Google.
+También funciona en:
+- **Netlify**: app.netlify.com → Add new site → Import from GitHub (incluye `netlify.toml`).
+- **Vercel**: importa el repositorio (incluye `vercel.json`).
+- **Hosting común (cPanel)**: sube todo el contenido a `public_html`.

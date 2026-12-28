@@ -8,63 +8,54 @@
         "id": "corte",
         "nombre": "Corte",
         "descripcion": null,
-        "precioDesde": null,
         "detalle": null
       },
       {
         "id": "tinturados",
         "nombre": "Tinturados",
         "descripcion": null,
-        "precioDesde": null,
         "detalle": null
       },
       {
         "id": "balayage",
         "nombre": "Balayage",
         "descripcion": "Degradado natural de luz, de medios a puntas.",
-        "precioDesde": null,
         "detalle": null
       },
       {
         "id": "visos",
         "nombre": "Visos y punto de luz",
         "descripcion": null,
-        "precioDesde": null,
         "detalle": null
       },
       {
         "id": "alisado-organico",
         "nombre": "Alisado orgánico",
         "descripcion": "Cabello liso, sin frizz y con brillo.",
-        "precioDesde": null,
         "detalle": null
       },
       {
         "id": "masaje-capilar",
         "nombre": "Masaje capilar",
         "descripcion": null,
-        "precioDesde": null,
         "detalle": null
       },
       {
         "id": "ritual-olaplex",
         "nombre": "Ritual capilar Olaplex",
         "descripcion": "Reparación de la fibra capilar con Olaplex.",
-        "precioDesde": null,
         "detalle": null
       },
       {
         "id": "reconstructivo-premium",
         "nombre": "Masaje reconstructivo Premium",
         "descripcion": null,
-        "precioDesde": null,
         "detalle": null
       },
       {
         "id": "cambio-look",
         "nombre": "Pack Cambio de Look técnica italiana",
         "descripcion": null,
-        "precioDesde": null,
         "detalle": null
       }
     ]
@@ -78,35 +69,30 @@
         "id": "lifting",
         "nombre": "Lifting de pestañas",
         "descripcion": null,
-        "precioDesde": null,
         "detalle": null
       },
       {
         "id": "ondulacion",
         "nombre": "Ondulación de pestañas",
         "descripcion": null,
-        "precioDesde": null,
         "detalle": null
       },
       {
         "id": "botox-pestanas",
         "nombre": "Botox de pestañas",
         "descripcion": null,
-        "precioDesde": null,
         "detalle": null
       },
       {
         "id": "laminado-cejas",
         "nombre": "Laminado de cejas",
         "descripcion": null,
-        "precioDesde": null,
         "detalle": null
       },
       {
         "id": "tinte",
         "nombre": "Tinte de cejas y pestañas",
         "descripcion": null,
-        "precioDesde": null,
         "detalle": null
       }
     ]
@@ -120,28 +106,24 @@
         "id": "microblading",
         "nombre": "Microblading de cejas",
         "descripcion": "Técnica pelo a pelo, color natural.",
-        "precioDesde": null,
         "detalle": null
       },
       {
         "id": "micro-cejas",
         "nombre": "Micropigmentación de cejas",
         "descripcion": null,
-        "precioDesde": null,
         "detalle": null
       },
       {
         "id": "delineado",
         "nombre": "Delineado de ojos",
         "descripcion": null,
-        "precioDesde": null,
         "detalle": null
       },
       {
         "id": "micro-labios",
         "nombre": "Micropigmentación de labios",
         "descripcion": "Color natural y duradero, corrige asimetrías y define contornos.",
-        "precioDesde": null,
         "detalle": null
       }
     ]
@@ -155,35 +137,30 @@
         "id": "facial-premium",
         "nombre": "Experiencia Facial Premium",
         "descripcion": null,
-        "precioDesde": null,
         "detalle": null
       },
       {
         "id": "colageno",
         "nombre": "Bioestimulación de colágeno",
         "descripcion": null,
-        "precioDesde": null,
         "detalle": null
       },
       {
         "id": "hialuropen",
         "nombre": "Hialuropen",
         "descripcion": "Volumen de labios sin agujas.",
-        "precioDesde": null,
         "detalle": null
       },
       {
         "id": "hidratacion-labios",
         "nombre": "Hidratación de labios",
         "descripcion": null,
-        "precioDesde": null,
         "detalle": null
       },
       {
         "id": "rejuvenecimiento",
         "nombre": "Rejuvenecimiento facial",
         "descripcion": null,
-        "precioDesde": null,
         "detalle": null
       }
     ]
@@ -197,14 +174,12 @@
         "id": "cera",
         "nombre": "Depilación con cera",
         "descripcion": "Todas las zonas.",
-        "precioDesde": null,
         "detalle": null
       },
       {
         "id": "laser-rostro",
         "nombre": "Láser Triláser rostro",
         "descripcion": "Láser Triláser sin dolor. 6 sesiones por zona.",
-        "precioDesde": 99000,
         "detalle": [
           "Mentón",
           "Entrecejo",
@@ -219,7 +194,6 @@
         "id": "laser-amiga",
         "nombre": "Láser \"Para ti y una amiga\"",
         "descripcion": "Láser Triláser sin dolor. 6 sesiones por zona.",
-        "precioDesde": 399000,
         "detalle": [
           "Bozo",
           "Axilas",
@@ -233,7 +207,6 @@
         "id": "laser-zonas",
         "nombre": "Láser Triláser otras zonas",
         "descripcion": "Láser Triláser sin dolor.",
-        "precioDesde": null,
         "detalle": null
       }
     ]
@@ -247,14 +220,12 @@
         "id": "esmaltado",
         "nombre": "Esmaltado simple",
         "descripcion": null,
-        "precioDesde": null,
         "detalle": null
       },
       {
         "id": "nivelacion",
         "nombre": "Nivelación",
         "descripcion": null,
-        "precioDesde": null,
         "detalle": null
       }
     ]

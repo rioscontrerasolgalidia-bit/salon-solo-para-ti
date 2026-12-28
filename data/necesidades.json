@@ -1,0 +1,58 @@
+[
+  {
+    "id": "brillo",
+    "pestana": "Más brillo",
+    "servicio": "Ritual capilar Olaplex",
+    "palabra": "BRILLO",
+    "descripcion": "Repara la fibra capilar y devuelve el brillo a tu cabello.",
+    "imagen": "img/galeria/brillo.webp"
+  },
+  {
+    "id": "look",
+    "pestana": "Cambio de look",
+    "servicio": "Pack Cambio de Look técnica italiana",
+    "palabra": "LOOK",
+    "descripcion": "Un cambio completo con técnica italiana, pensado para ti.",
+    "imagen": "img/galeria/mechas-platinadas.webp"
+  },
+  {
+    "id": "hidratado",
+    "pestana": "Cabello hidratado",
+    "servicio": "Masaje reconstructivo Premium",
+    "palabra": "HIDRATA",
+    "descripcion": "Hidratación profunda para cabello seco o maltratado.",
+    "imagen": "img/galeria/liso-oscuro.webp"
+  },
+  {
+    "id": "cejas",
+    "pestana": "Cejas perfectas",
+    "servicio": "Microblading de cejas",
+    "palabra": "CEJAS",
+    "descripcion": "Técnica pelo a pelo que corrige imperfecciones con color natural.",
+    "imagen": "img/galeria/cejas-pestanas.webp"
+  },
+  {
+    "id": "labios",
+    "pestana": "Labios con color",
+    "servicio": "Micropigmentación de labios",
+    "palabra": "LABIOS",
+    "descripcion": "Color natural y duradero que define el contorno de tus labios.",
+    "imagen": "img/galeria/micropigmentacion-labios.webp"
+  },
+  {
+    "id": "piel",
+    "pestana": "Piel radiante",
+    "servicio": "Experiencia Facial Premium",
+    "palabra": "PIEL",
+    "descripcion": "Un ritual facial para que tu piel se vea luminosa.",
+    "imagen": null
+  },
+  {
+    "id": "laser",
+    "pestana": "Depilación sin dolor",
+    "servicio": "Depilación láser Triláser",
+    "palabra": "LÁSER",
+    "descripcion": "Láser Triláser sin dolor, 6 sesiones por zona.",
+    "imagen": "img/galeria/depilacion-laser.webp"
+  }
+]

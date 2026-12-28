@@ -9,7 +9,14 @@
       "volumen"
     ],
     "precio": null,
-    "imagen": "img/productos/verb-ghost.webp"
+    "imagen": "img/productos/verb-ghost.webp",
+    "precioAnterior": null,
+    "stock": null,
+    "linkPago": "",
+    "imagen2": null,
+    "destacado": true,
+    "rankingVentas": null,
+    "tipo": "producto"
   },
   {
     "id": "verb-purple",
@@ -20,7 +27,14 @@
       "color"
     ],
     "precio": null,
-    "imagen": "img/productos/verb-purple-mask.webp"
+    "imagen": "img/productos/verb-purple-mask.webp",
+    "precioAnterior": null,
+    "stock": null,
+    "linkPago": "",
+    "imagen2": null,
+    "destacado": false,
+    "rankingVentas": null,
+    "tipo": "producto"
   },
   {
     "id": "verb-hydrating",
@@ -31,7 +45,14 @@
       "hidratacion"
     ],
     "precio": null,
-    "imagen": "img/productos/verb-hydrating-mask.webp"
+    "imagen": "img/productos/verb-hydrating-mask.webp",
+    "precioAnterior": null,
+    "stock": null,
+    "linkPago": "",
+    "imagen2": null,
+    "destacado": false,
+    "rankingVentas": null,
+    "tipo": "producto"
   },
   {
     "id": "verb-leave-in",
@@ -42,7 +63,14 @@
       "hidratacion"
     ],
     "precio": null,
-    "imagen": "img/productos/verb-leave-in.webp"
+    "imagen": "img/productos/verb-leave-in.webp",
+    "precioAnterior": null,
+    "stock": null,
+    "linkPago": "",
+    "imagen2": null,
+    "destacado": false,
+    "rankingVentas": null,
+    "tipo": "producto"
   },
   {
     "id": "olaplex-4",
@@ -53,7 +81,14 @@
       "reparacion"
     ],
     "precio": null,
-    "imagen": "img/productos/olaplex-4-5-9.webp"
+    "imagen": "img/productos/olaplex-4-5-9.webp",
+    "precioAnterior": null,
+    "stock": null,
+    "linkPago": "",
+    "imagen2": "img/productos/olaplex-kit.webp",
+    "destacado": false,
+    "rankingVentas": null,
+    "tipo": "producto"
   },
   {
     "id": "olaplex-5",
@@ -65,7 +100,14 @@
       "hidratacion"
     ],
     "precio": null,
-    "imagen": "img/productos/olaplex-4-5-9.webp"
+    "imagen": "img/productos/olaplex-4-5-9.webp",
+    "precioAnterior": null,
+    "stock": null,
+    "linkPago": "",
+    "imagen2": "img/productos/olaplex-kit.webp",
+    "destacado": false,
+    "rankingVentas": null,
+    "tipo": "producto"
   },
   {
     "id": "olaplex-9",
@@ -76,7 +118,14 @@
       "reparacion"
     ],
     "precio": null,
-    "imagen": "img/productos/olaplex-9.webp"
+    "imagen": "img/productos/olaplex-9.webp",
+    "precioAnterior": null,
+    "stock": null,
+    "linkPago": "",
+    "imagen2": "img/productos/olaplex-kit.webp",
+    "destacado": true,
+    "rankingVentas": null,
+    "tipo": "producto"
   },
   {
     "id": "justk-colour",
@@ -87,7 +136,14 @@
       "color"
     ],
     "precio": null,
-    "imagen": "img/productos/justk-colour.webp"
+    "imagen": "img/productos/justk-colour.webp",
+    "precioAnterior": null,
+    "stock": null,
+    "linkPago": "",
+    "imagen2": null,
+    "destacado": false,
+    "rankingVentas": null,
+    "tipo": "producto"
   },
   {
     "id": "justk-hairloss",
@@ -98,7 +154,14 @@
       "caida"
     ],
     "precio": null,
-    "imagen": "img/productos/justk-hairloss.webp"
+    "imagen": "img/productos/justk-hairloss.webp",
+    "precioAnterior": null,
+    "stock": null,
+    "linkPago": "",
+    "imagen2": null,
+    "destacado": false,
+    "rankingVentas": null,
+    "tipo": "producto"
   },
   {
     "id": "justk-volumizing",
@@ -109,7 +172,14 @@
       "volumen"
     ],
     "precio": null,
-    "imagen": "img/productos/justk-volumizing.webp"
+    "imagen": "img/productos/justk-volumizing.webp",
+    "precioAnterior": null,
+    "stock": null,
+    "linkPago": "",
+    "imagen2": null,
+    "destacado": false,
+    "rankingVentas": null,
+    "tipo": "producto"
   },
   {
     "id": "justk-pack-fino",
@@ -120,7 +190,66 @@
       "volumen"
     ],
     "precio": 30000,
-    "imagen": "img/productos/pack-cabello-fino.webp"
+    "imagen": "img/productos/pack-cabello-fino.webp",
+    "precioAnterior": null,
+    "stock": null,
+    "linkPago": "",
+    "imagen2": "img/productos/justk-volumizing.webp",
+    "destacado": true,
+    "rankingVentas": null,
+    "tipo": "kit",
+    "incluye": [
+      "Shampoo Volumizing",
+      "Acondicionador Volumizing",
+      "Crema de peinar"
+    ]
+  },
+  {
+    "id": "kit-verb-ghost",
+    "marca": "VERB",
+    "nombre": "Kit Ghost",
+    "paraQue": "Shampoo Ghost, acondicionador Ghost y aceite Ghost.",
+    "necesidades": [
+      "hidratacion",
+      "volumen"
+    ],
+    "precio": null,
+    "precioAnterior": null,
+    "stock": null,
+    "linkPago": "",
+    "imagen": "img/productos/verb-ghost.webp",
+    "imagen2": null,
+    "destacado": false,
+    "rankingVentas": null,
+    "tipo": "kit",
+    "incluye": [
+      "Shampoo Ghost",
+      "Acondicionador Ghost",
+      "Aceite Ghost"
+    ]
+  },
+  {
+    "id": "kit-olaplex",
+    "marca": "Olaplex",
+    "nombre": "Kit Olaplex Nº4, Nº5 y Nº9",
+    "paraQue": "Rutina de reparación completa: shampoo, acondicionador y protector.",
+    "necesidades": [
+      "reparacion"
+    ],
+    "precio": null,
+    "precioAnterior": null,
+    "stock": null,
+    "linkPago": "",
+    "imagen": "img/productos/olaplex-kit.webp",
+    "imagen2": "img/productos/olaplex-4-5-9.webp",
+    "destacado": false,
+    "rankingVentas": null,
+    "tipo": "kit",
+    "incluye": [
+      "Nº4 Shampoo",
+      "Nº5 Acondicionador",
+      "Nº9 Protector"
+    ]
   },
   {
     "id": "justk-purifying",
@@ -129,7 +258,14 @@
     "paraQue": "Con árbol de té y romero, para cuero cabelludo graso.",
     "necesidades": [],
     "precio": null,
-    "imagen": "img/productos/justk-purifying.webp"
+    "imagen": "img/productos/justk-purifying.webp",
+    "precioAnterior": null,
+    "stock": null,
+    "linkPago": "",
+    "imagen2": null,
+    "destacado": false,
+    "rankingVentas": null,
+    "tipo": "producto"
   },
   {
     "id": "justk-curl",
@@ -140,7 +276,14 @@
       "rizos"
     ],
     "precio": null,
-    "imagen": "img/productos/justk-curl.webp"
+    "imagen": "img/productos/justk-curl.webp",
+    "precioAnterior": null,
+    "stock": null,
+    "linkPago": "",
+    "imagen2": null,
+    "destacado": false,
+    "rankingVentas": null,
+    "tipo": "producto"
   },
   {
     "id": "justk-repairing",
@@ -151,7 +294,14 @@
       "reparacion"
     ],
     "precio": null,
-    "imagen": "img/productos/justk-repairing.webp"
+    "imagen": "img/productos/justk-repairing.webp",
+    "precioAnterior": null,
+    "stock": null,
+    "linkPago": "",
+    "imagen2": null,
+    "destacado": false,
+    "rankingVentas": null,
+    "tipo": "producto"
   },
   {
     "id": "justk-nourishing",
@@ -162,7 +312,14 @@
       "hidratacion"
     ],
     "precio": null,
-    "imagen": "img/productos/justk-nourishing.webp"
+    "imagen": "img/productos/justk-nourishing.webp",
+    "precioAnterior": null,
+    "stock": null,
+    "linkPago": "",
+    "imagen2": null,
+    "destacado": false,
+    "rankingVentas": null,
+    "tipo": "producto"
   },
   {
     "id": "epoch",
@@ -171,7 +328,14 @@
     "paraQue": "Consulta en el salón la línea disponible.",
     "necesidades": [],
     "precio": null,
-    "imagen": "img/productos/epoch.webp"
+    "imagen": "img/productos/epoch.webp",
+    "precioAnterior": null,
+    "stock": null,
+    "linkPago": "",
+    "imagen2": null,
+    "destacado": false,
+    "rankingVentas": null,
+    "tipo": "producto"
   },
   {
     "id": "cebolla",
@@ -182,7 +346,14 @@
       "caida"
     ],
     "precio": null,
-    "imagen": "img/productos/cebolla.webp"
+    "imagen": "img/productos/cebolla.webp",
+    "precioAnterior": null,
+    "stock": null,
+    "linkPago": "",
+    "imagen2": null,
+    "destacado": false,
+    "rankingVentas": null,
+    "tipo": "producto"
   },
   {
     "id": "botox-capilar",
@@ -193,7 +364,14 @@
       "reparacion"
     ],
     "precio": null,
-    "imagen": "img/productos/botox.webp"
+    "imagen": "img/productos/botox.webp",
+    "precioAnterior": null,
+    "stock": null,
+    "linkPago": "",
+    "imagen2": null,
+    "destacado": false,
+    "rankingVentas": null,
+    "tipo": "producto"
   },
   {
     "id": "h2o",
@@ -204,6 +382,13 @@
       "hidratacion"
     ],
     "precio": null,
-    "imagen": "img/productos/h2o.webp"
+    "imagen": "img/productos/h2o.webp",
+    "precioAnterior": null,
+    "stock": null,
+    "linkPago": "",
+    "imagen2": null,
+    "destacado": false,
+    "rankingVentas": null,
+    "tipo": "producto"
   }
 ]

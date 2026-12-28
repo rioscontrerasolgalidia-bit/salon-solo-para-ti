@@ -1,0 +1,26 @@
+[
+  {
+    "titulo": "El curso integral más completo",
+    "imagen": null,
+    "alt": "Promoción: el curso integral más completo",
+    "boton": "Consultar ahora",
+    "enlace": "whatsapp",
+    "mensaje": "Hola, quiero información del curso integral."
+  },
+  {
+    "titulo": "Concurso: gana una beca para la masterclass",
+    "imagen": null,
+    "alt": "Promoción: concurso para ganar una beca para la masterclass",
+    "boton": "Quiero participar",
+    "enlace": "whatsapp",
+    "mensaje": "Hola, quiero participar en el concurso de la beca para la masterclass."
+  },
+  {
+    "titulo": "[FECHA] Próxima Masterclass",
+    "imagen": null,
+    "alt": "Promoción de la próxima masterclass",
+    "boton": "Reservar mi cupo",
+    "enlace": "whatsapp",
+    "mensaje": "Hola, quiero reservar mi cupo en la próxima masterclass."
+  }
+]

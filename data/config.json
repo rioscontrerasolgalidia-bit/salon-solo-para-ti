@@ -1,0 +1,81 @@
+{
+  "portada": {
+    "titulo": "MERECES SENTIRTE PODEROSA",
+    "subtitulo": "Tu belleza, tu confianza, tu momento. Sólo para ti.",
+    "video": "img/video/hero.mp4",
+    "imagenEscritorio": "img/portada/portada-escritorio.webp",
+    "imagenMovil": "img/portada/portada-movil.webp"
+  },
+  "anuncios": [
+    "REBAJAS RELÁMPAGO",
+    "Retiro en Villa Alemana o San Felipe",
+    "Pago seguro con Mercado Pago"
+  ],
+  "proximaMasterclass": "[FECHA]",
+  "ventanita": {
+    "segundos": 4,
+    "texto": "Tienes ofertas relámpago disponibles reservando por la web",
+    "enlace": "Ver tus ofertas"
+  },
+  "paraQuien": [
+    "Si quieres un cambio de look con técnica profesional",
+    "Si tu cabello está dañado y necesitas recuperarlo",
+    "Si buscas depilación duradera y sin dolor",
+    "Si quieres aprender y emprender en belleza",
+    "Si quieres volver a sentirte radiante y segura"
+  ],
+  "categoriasTienda": {
+    "todas": {
+      "titulo": "Tienda Solo Para Ti",
+      "frase": "Las líneas profesionales que usamos en el salón, para tu rutina en casa."
+    },
+    "color": {
+      "titulo": "Color",
+      "frase": "Para proteger y prolongar el color de tu cabello."
+    },
+    "volumen": {
+      "titulo": "Volumen",
+      "frase": "Para cabellos finos que necesitan más cuerpo."
+    },
+    "caida": {
+      "titulo": "Caída",
+      "frase": "Para cabello con tendencia a la caída."
+    },
+    "reparacion": {
+      "titulo": "Reparación",
+      "frase": "Para cabello dañado, quebradizo o con puntas abiertas."
+    },
+    "hidratacion": {
+      "titulo": "Hidratación",
+      "frase": "Para cabello seco que necesita suavidad y brillo."
+    },
+    "rizos": {
+      "titulo": "Rizos",
+      "frase": "Para definir rizos y ondas sin frizz."
+    }
+  },
+  "secciones": {
+    "barraAnuncios": true,
+    "portada": true,
+    "ofertas": true,
+    "destacados": true,
+    "circulos": true,
+    "quiero": true,
+    "servicios": true,
+    "marcas": true,
+    "paraQuien": true,
+    "galeria": true,
+    "sobre": true,
+    "equipo": true,
+    "articulos": true,
+    "preguntas": true,
+    "sucursales": true,
+    "ventanita": true,
+    "barraInferior": true,
+    "giftCard": true,
+    "academiaBanner": true,
+    "academiaPromos": true,
+    "certificacion": true,
+    "formacionAvanzada": true
+  }
+}

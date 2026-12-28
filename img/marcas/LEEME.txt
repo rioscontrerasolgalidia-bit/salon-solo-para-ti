@@ -1,0 +1,2 @@
+Coloca aquí los logos de las marcas (SVG o PNG con fondo transparente, unos 240x96 px)
+y escribe su ruta en data/marcas.json, campo "logo".

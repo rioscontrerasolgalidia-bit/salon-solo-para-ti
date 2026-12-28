@@ -1,12 +1,16 @@
 [
   {
     "id": "laser-rostro",
-    "servicio": "Depilación láser Triláser rostro, 6 sesiones por zona",
-    "categoria": "depilacion",
-    "precioNormal": null,
-    "precioWeb": 99000,
+    "nombre": "Depilación láser rostro",
+    "serviciosIncluidos": [
+      "Láser Triláser sin dolor",
+      "6 sesiones por zona",
+      "Mentón, entrecejo, bozo, barbilla, patillas, pómulos o frente"
+    ],
+    "precioAnterior": null,
+    "precioOferta": 99000,
     "inicio": "2026-12-01T00:00:00-03:00",
-    "fin": "2026-12-31T23:59:00-03:00",
+    "fin": "2027-01-31T23:59:00-03:00",
     "cupos": null,
     "sucursal": "Ambas",
     "codigo": "WEB-LASER-ROSTRO",
@@ -14,28 +18,36 @@
   },
   {
     "id": "laser-amiga",
-    "servicio": "Láser \"Para ti y una amiga\": 6 zonas, 6 sesiones por zona",
-    "categoria": "depilacion",
-    "precioNormal": null,
-    "precioWeb": 399000,
+    "nombre": "Láser \"Para ti y una amiga\"",
+    "serviciosIncluidos": [
+      "Bozo, axilas, rebaje, interglúteo, entrepiernas y piernas completas",
+      "6 sesiones por zona",
+      "Láser Triláser sin dolor"
+    ],
+    "precioAnterior": null,
+    "precioOferta": 399000,
     "inicio": "2026-12-01T00:00:00-03:00",
-    "fin": "2026-12-31T23:59:00-03:00",
+    "fin": "2027-01-31T23:59:00-03:00",
     "cupos": null,
     "sucursal": "Ambas",
     "codigo": "WEB-LASER-AMIGA",
     "imagen": null
   },
   {
-    "id": "balayage",
-    "servicio": "Balayage",
-    "categoria": "cabello",
-    "precioNormal": null,
-    "precioWeb": null,
+    "id": "pack-mirada-cabello",
+    "nombre": "Pack mirada y cabello",
+    "serviciosIncluidos": [
+      "Ondulación de pestañas",
+      "Corte",
+      "Hidratación capilar"
+    ],
+    "precioAnterior": null,
+    "precioOferta": null,
     "inicio": "2026-12-01T00:00:00-03:00",
-    "fin": "2026-12-20T23:59:00-03:00",
+    "fin": "2027-01-31T23:59:00-03:00",
     "cupos": null,
-    "sucursal": "Villa Alemana",
-    "codigo": "WEB-BALAYAGE",
-    "imagen": "img/galeria/balayage-ondas.webp"
+    "sucursal": "Ambas",
+    "codigo": "WEB-PACK-MIRADA",
+    "imagen": "img/galeria/cejas-pestanas.webp"
   }
 ]

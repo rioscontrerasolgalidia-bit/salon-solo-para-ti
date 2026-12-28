@@ -1,0 +1,2 @@
+Coloca aquí el video de portada como hero.mp4 (menos de 5 MB, sin sonido).
+Se activa solo: si el archivo no existe, se muestra la foto de img/portada/.

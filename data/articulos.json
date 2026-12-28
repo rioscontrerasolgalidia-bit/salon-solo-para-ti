@@ -1,0 +1,35 @@
+[
+  {
+    "id": "cuidados-balayage",
+    "numero": 5,
+    "titulo": "cuidados para mantener tu balayage",
+    "resumen": "[RESUMEN]",
+    "imagen": "img/galeria/balayage-ondas.webp",
+    "fecha": "[FECHA]",
+    "contenido": [
+      "[CONTENIDO]"
+    ]
+  },
+  {
+    "id": "cejas-despues-microblading",
+    "numero": 3,
+    "titulo": "claves para cuidar tus cejas después del microblading",
+    "resumen": "[RESUMEN]",
+    "imagen": "img/galeria/cejas-pestanas.webp",
+    "fecha": "[FECHA]",
+    "contenido": [
+      "[CONTENIDO]"
+    ]
+  },
+  {
+    "id": "antes-del-laser",
+    "numero": 4,
+    "titulo": "preguntas antes de empezar tu depilación láser",
+    "resumen": "[RESUMEN]",
+    "imagen": "img/galeria/depilacion-laser.webp",
+    "fecha": "[FECHA]",
+    "contenido": [
+      "[CONTENIDO]"
+    ]
+  }
+]

@@ -13,5 +13,14 @@ window.SPT = {
   reservas: {
     proveedor: "whatsapp",
     urlAgenda: ""
+  },
+
+  /* Pagos de la tienda
+     modo: "link"    -> cada producto usa su linkPago de Mercado Pago (data/productos.json);
+                        si no tiene link, el botón ofrece "Pedir por WhatsApp" (actual).
+     modo: "carrito" -> botón "Agregar al carrito" para pagar varios productos juntos con
+                        Checkout de Mercado Pago o Flow (requiere conectar un servidor, ver README). */
+  pagos: {
+    modo: "link"
   }
 };
