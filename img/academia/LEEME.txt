@@ -1,0 +1,3 @@
+Logo de CONGREPECH: guarda aquí el archivo oficial como congrepech.png
+(fondo transparente, unos 240x120 px). Aparece solo en el Curso de Epilación y Depilación.
+Si tu archivo tiene otro nombre o formato, cambia "logoCertificado" en data/cursos.json.

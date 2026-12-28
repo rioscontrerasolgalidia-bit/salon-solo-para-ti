@@ -1,1 +1,4 @@
 Coloca aquí las imágenes de promoción de la academia (flyers) y escribe su ruta en data/promos-academia.json.
+
+Logo de CONGREPECH: guarda el archivo oficial como congrepech.png (fondo transparente, unos 240x120 px)
+en la carpeta img/academia/. Aparece solo en el Curso de Epilación y Depilación.

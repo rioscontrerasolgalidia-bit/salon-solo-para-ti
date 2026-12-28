@@ -8,7 +8,8 @@
       "4 semanas",
       "Grupos de 6 alumnas",
       "Práctica en modelo real",
-      "Materiales incluidos"
+      "Materiales incluidos",
+      "Certificado CONGREPECH"
     ],
     "malla": [
       "Fundamentos",
@@ -19,7 +20,9 @@
     ],
     "imagen": null,
     "seccion": "certificacion",
-    "certificado": true
+    "certificado": true,
+    "certificadoPor": "CONGREPECH",
+    "logoCertificado": "img/academia/congrepech.png"
   },
   {
     "id": "salones",
