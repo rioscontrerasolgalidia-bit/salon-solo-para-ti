@@ -17,10 +17,13 @@ window.SPT = {
 
   /* Pagos de la tienda
      modo: "link"    -> cada producto usa su linkPago de Mercado Pago (data/productos.json);
-                        si no tiene link, el botón ofrece "Pedir por WhatsApp" (actual).
+                        si no tiene link, usa linkGeneral (actual).
      modo: "carrito" -> botón "Agregar al carrito" para pagar varios productos juntos con
                         Checkout de Mercado Pago o Flow (requiere conectar un servidor, ver README). */
   pagos: {
-    modo: "link"
+    modo: "link",
+    /* Link de pago general de Mercado Pago (opcional). Se usa en los productos
+       que todavía no tienen su propio linkPago. Vacío = el botón avisa "disponible pronto". */
+    linkGeneral: ""
   }
 };

@@ -2,7 +2,7 @@
   {
     "id": "epilacion",
     "nombre": "Curso de Epilación y Depilación",
-    "tipo": "Curso presencial",
+    "tipo": "Curso",
     "resumen": "Formación práctica para empezar a trabajar con cera y emprender con tu propio servicio.",
     "datos": [
       "4 semanas",
@@ -22,36 +22,67 @@
     "seccion": "certificacion",
     "certificado": true,
     "certificadoPor": "CONGREPECH",
-    "logoCertificado": "img/academia/congrepech.png"
+    "logoCertificado": "img/academia/congrepech.png",
+    "modalidad": "Presencial"
   },
   {
-    "id": "salones",
-    "nombre": "Capacitaciones para salones a domicilio",
-    "tipo": "En tu salón",
-    "resumen": "Vamos a tu salón y capacitamos a tu equipo en las técnicas que más se venden.",
+    "id": "masterclass-1",
+    "nombre": "Masterclass [TEMA]",
+    "tipo": "Masterclass",
+    "modalidad": "[ONLINE / PRESENCIAL]",
+    "resumen": "[DESCRIPCIÓN]",
     "datos": [
-      "Colorimetría",
-      "Balayage",
-      "Lifting",
-      "Epilación con cera",
-      "Tratamientos capilares"
+      "[FECHA]",
+      "[DURACIÓN]",
+      "[SUCURSAL o plataforma]"
     ],
-    "malla": [
-      "Cálculo de costos",
-      "Estrategias de venta",
-      "Organización de agenda"
-    ],
+    "malla": [],
     "imagen": null,
     "seccion": "avanzada",
     "certificado": false
   },
   {
-    "id": "masterclass",
-    "nombre": "Masterclass",
-    "tipo": "Sesión intensiva",
-    "resumen": "Clases intensivas con Yesenia sobre técnicas específicas. Consulta por la próxima fecha y el tema.",
+    "id": "masterclass-2",
+    "nombre": "Masterclass [TEMA]",
+    "tipo": "Masterclass",
+    "modalidad": "[ONLINE / PRESENCIAL]",
+    "resumen": "[DESCRIPCIÓN]",
     "datos": [
-      "Fecha por confirmar"
+      "[FECHA]",
+      "[DURACIÓN]",
+      "[SUCURSAL o plataforma]"
+    ],
+    "malla": [],
+    "imagen": null,
+    "seccion": "avanzada",
+    "certificado": false
+  },
+  {
+    "id": "masterclass-3",
+    "nombre": "Masterclass [TEMA]",
+    "tipo": "Masterclass",
+    "modalidad": "[ONLINE / PRESENCIAL]",
+    "resumen": "[DESCRIPCIÓN]",
+    "datos": [
+      "[FECHA]",
+      "[DURACIÓN]",
+      "[SUCURSAL o plataforma]"
+    ],
+    "malla": [],
+    "imagen": null,
+    "seccion": "avanzada",
+    "certificado": false
+  },
+  {
+    "id": "masterclass-4",
+    "nombre": "Masterclass [TEMA]",
+    "tipo": "Masterclass",
+    "modalidad": "[ONLINE / PRESENCIAL]",
+    "resumen": "[DESCRIPCIÓN]",
+    "datos": [
+      "[FECHA]",
+      "[DURACIÓN]",
+      "[SUCURSAL o plataforma]"
     ],
     "malla": [],
     "imagen": null,

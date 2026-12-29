@@ -7,7 +7,7 @@ Sitio estático en HTML, CSS y JavaScript puros. No necesita instalación ni pas
 ```
 index.html       Inicio: portada, ofertas, destacados, círculos, "Quiero…", servicios, marcas,
                  ¿para quién?, galería, sobre Yesenia, equipo, consejos, preguntas, sucursales
-catalogo.html    Tienda de productos con filtros, orden, pago con Mercado Pago y Gift Card
+catalogo.html    Tienda de productos con filtros, orden y pago con Mercado Pago
 academia.html    Próxima masterclass, promociones, certificación y formación avanzada
 reservar.html    Formulario de reserva (abre WhatsApp)
 articulo.html    Página de cada consejo (articulo.html?a=<id>)
@@ -133,7 +133,9 @@ Cada oferta es un pack de servicios:
    ```json
    "linkPago": "https://mpago.la/2AbCdEf"
    ```
-6. Guarda y publica. El botón cambia solo de "Pedir por WhatsApp" a **"Comprar ahora"**.
+6. Guarda y publica. El botón **"Comprar ahora"** abre ese link.
+
+Mientras un producto no tenga link propio, "Comprar ahora" usa el link general de `js/config.js` (`pagos.linkGeneral`). Si ese campo también está vacío, el botón muestra el aviso "El pago con Mercado Pago estará disponible muy pronto".
 
 Si cambias el precio de un producto, crea un link nuevo con el precio nuevo y reemplázalo.
 
@@ -153,9 +155,14 @@ Para que una clienta pague varios productos juntos:
 
 ## Academia (`data/cursos.json`, `promos-academia.json`)
 
-- `cursos.json`: `seccion` es `"certificacion"` (botón "Consultar ahora") o `"avanzada"` (botón "Reservar mi cupo"). `certificado: true` agrega "Con certificado". Los cursos no llevan precio.
+- `cursos.json`: `seccion` es `"certificacion"` (botón "Consultar ahora") o `"avanzada"` (las Masterclass, en carrusel, con botón "Reservar mi cupo"). `certificado: true` agrega "Con certificado"; `certificadoPor` y `logoCertificado` muestran el sello (logo en `img/academia/congrepech.png`). Los cursos no llevan precio.
+- `modalidad`: escribe `"Online"` o `"Presencial"` en cada curso. Las 4 Masterclass vienen con `[ONLINE / PRESENCIAL]`, `[TEMA]`, `[FECHA]`, `[DURACIÓN]` y `[DESCRIPCIÓN]` para completar. Para agregar o quitar una Masterclass, copia o borra un bloque.
 - `promos-academia.json`: las imágenes del carrusel de promociones. Pon el flyer en `img/academia/promos/` y su ruta en `imagen`. Se muestra completo, sin recortes. `enlace: "whatsapp"` abre WhatsApp con el texto de `mensaje`; también puedes poner otra dirección.
 - El carrusel avanza cada 5 segundos y se pausa al tocarlo o pasar el mouse.
+
+## Gift Card
+
+Está en la página de inicio, debajo de "Todos los servicios". El botón abre WhatsApp. Se oculta con `"giftCard": false` en `data/config.json`.
 
 ## Equipo, preguntas y consejos
 

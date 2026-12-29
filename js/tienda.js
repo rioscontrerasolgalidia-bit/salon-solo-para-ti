@@ -23,8 +23,9 @@ const Carrito = {
 };
 const comprar = p => {
   if (C.pagos?.modo === 'carrito') return { tipo: 'boton', texto: 'Agregar al carrito' };
-  if (p.linkPago) return { tipo: 'link', href: p.linkPago, texto: 'Comprar ahora' };
-  return { tipo: 'link', href: wa(`Hola, lo quiero: ${p.marca} ${p.nombre}${p.precio ? ' (' + clp(p.precio) + ')' : ''}. ¿Está disponible?`), texto: 'Pedir por WhatsApp', wa: true };
+  const href = p.linkPago || C.pagos?.linkGeneral;
+  if (href) return { tipo: 'link', href, texto: 'Comprar ahora' };
+  return { tipo: 'pendiente', texto: 'Comprar ahora' };
 };
 window.SPTcarrito = Carrito;
 
@@ -54,7 +55,8 @@ Promise.all([getJSON('data/productos.json'), cfg]).then(([list, c]) => {
     const d = dcto(p), ago = agotado(p), cp = comprar(p);
     const accion = ago ? `<span class="btn sm" aria-disabled="true">Agotado</span>`
       : cp.tipo === 'boton' ? `<button class="btn sm" data-add="${esc(p.id)}">${esc(cp.texto)}</button>`
-      : `<a class="btn sm" href="${esc(cp.href)}"${cp.wa ? '' : ' target="_blank" rel="noopener"'}>${cp.wa ? ICON_WA : ''}${esc(cp.texto)}</a>`;
+      : cp.tipo === 'pendiente' ? `<button class="btn sm" type="button" data-pend>${esc(cp.texto)}</button>`
+      : `<a class="btn sm" href="${esc(cp.href)}" target="_blank" rel="noopener">${esc(cp.texto)}</a>`;
     return `<article class="pr">
       <div class="foto${p.imagen2 ? ' doble' : ''}">
         <div class="etqs">${d ? `<span class="etq">${d}% OFF</span>` : ''}${ago ? '<span class="etq ago">Agotado</span>' : ''}${p.tipo === 'kit' ? '<span class="etq kit">Kit</span>' : ''}</div>
@@ -87,10 +89,15 @@ Promise.all([getJSON('data/productos.json'), cfg]).then(([list, c]) => {
   $('#orden').addEventListener('change', e => { f.orden = e.target.value; draw(); });
   /* segunda foto al tocar en celular */
   box.addEventListener('touchstart', e => { const fo = e.target.closest('.foto.doble'); if (fo) fo.classList.toggle('ver2'); }, { passive: true });
+  box.addEventListener('click', e => { if (e.target.closest('[data-pend]')) aviso('El pago con Mercado Pago estará disponible muy pronto.'); });
   box.addEventListener('click', e => { const b = e.target.closest('[data-add]'); if (b) { Carrito.agregar(list.find(p => p.id === b.dataset.add)); b.textContent = 'Agregado'; } });
   draw();
 }).catch(() => U.fail(box, 'el catálogo'));
 
-const gift = document.getElementById('gift-btn');
-if (gift) gift.href = wa('Hola, quiero comprar una Gift Card digital de Solo Para Ti.');
+function aviso(txt) {
+  document.querySelector('.toast.pago')?.remove();
+  const t = document.createElement('div'); t.className = 'toast pago'; t.setAttribute('role', 'status');
+  t.innerHTML = `<div><p>${esc(txt)}</p></div><button class="x" aria-label="Cerrar aviso">&times;</button>`;
+  document.body.append(t); t.querySelector('.x').onclick = () => t.remove(); setTimeout(() => t.remove(), 4000);
+}
 })();

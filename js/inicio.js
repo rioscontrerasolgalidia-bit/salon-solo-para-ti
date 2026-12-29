@@ -108,6 +108,8 @@ if (eq) getJSON('data/equipo.json').then(list => {
     ${m.instagram ? `<a class="ig" href="https://www.instagram.com/${esc(m.instagram)}/">Instagram @${esc(m.instagram)}</a>` : '<span class="nota">Instagram: [INSTAGRAM]</span>'}
     </div></article>`).join('');
 }).catch(() => fail(eq, 'el equipo'));
+const gb = $('#gift-btn');
+if (gb) gb.href = wa('Hola, quiero comprar una Gift Card digital de Solo Para Ti.');
 const tb = $('#trabaja-btn');
 if (tb) tb.href = wa('Hola, quiero trabajar con ustedes en Solo Para Ti. Les cuento sobre mí:');
 
