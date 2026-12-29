@@ -6,7 +6,7 @@ Sitio estático en HTML, CSS y JavaScript puros. No necesita instalación ni pas
 
 ```
 index.html       Inicio: portada, ofertas, destacados, círculos, "Quiero…", servicios, marcas,
-                 ¿para quién?, galería, sobre Yesenia, equipo, consejos, preguntas, sucursales
+                 ¿para quién?, galería, sobre Yesenia, "¿Quieres trabajar con nosotras?", consejos, preguntas, sucursales
 catalogo.html    Tienda de productos con filtros, orden y pago con Mercado Pago
 academia.html    Próxima masterclass, promociones, certificación y formación avanzada
 reservar.html    Formulario de reserva (abre WhatsApp)
@@ -33,7 +33,7 @@ Busca estos textos en todo el proyecto y reemplázalos cuando tengas la informac
 
 - `[PRECIO]`: en los JSON aparece como `null`. Escribe el número sin puntos ni signo (ej. `25000`) y el sitio muestra `$25.000`.
 - `[DIRECCIÓN]` y `[HORARIO]`: en `data/sucursales.json` y en el bloque `schema.org` del `<head>` de cada página.
-- `[FECHA]`, `[NOMBRE]`, `[BIOGRAFÍA]`, `[ESPECIALIDAD]`, `[SUCURSAL]`, `[DÍAS]`, `[DISPONIBILIDAD]`, `[RESPUESTA]`, `[CONTENIDO]`, `[RESUMEN]`: en los JSON de la academia, el equipo, las preguntas y los artículos.
+- `[FECHA]`, `[TEMA]`, `[DURACIÓN]`, `[DESCRIPCIÓN]`, `[RESPUESTA]`, `[CONTENIDO]`, `[RESUMEN]`: en los JSON de la academia, las preguntas y los artículos.
 - `[FOTO]` / `[IMAGEN]`: aparecen en pantalla donde falta una foto. Se reemplazan escribiendo la ruta de la imagen en el JSON (campo `imagen` o `foto`).
 - `[DOMINIO]`: en el `<head>` de cada página (canonical, Open Graph y schema). Cámbialo por tu dominio real.
 
@@ -164,9 +164,9 @@ Para que una clienta pague varios productos juntos:
 
 Está en la página de inicio, debajo de "Todos los servicios". El botón abre WhatsApp. Se oculta con `"giftCard": false` en `data/config.json`.
 
-## Equipo, preguntas y consejos
+## Trabaja con nosotras, preguntas y consejos
 
-- `equipo.json`: la primera persona aparece destacada (Yesenia). Campos: `nombre`, `cargo`, `foto`, `bio`, `especialidades`, `instagram` (sin @), `disponibilidad`.
+- La sección "¿Quieres trabajar con nosotras?" abre WhatsApp para postular. Se oculta con `"equipo": false` en `data/config.json`.
 - `preguntas.json`: `pregunta` y `respuesta`. Completa los `[RESPUESTA]`.
 - `articulos.json`: `id` (va en el enlace), `numero` (el número grande), `titulo`, `resumen`, `imagen`, `fecha` y `contenido` (una lista de párrafos).
 

@@ -27,7 +27,7 @@ window.SPTU = { $, $$, esc, clp, wa, tel, getJSON, reservarURL, reservaServicio,
 
 const page = document.body.dataset.page;
 const inicio = page === 'inicio' ? '' : 'index.html';
-const links = [['Servicios', inicio + '#servicios'], ['Ofertas', inicio + '#ofertas'], ['Catálogo', 'catalogo.html', 'catalogo'], ['Academia', 'academia.html', 'academia'], ['Equipo', inicio + '#equipo'], ['Preguntas', inicio + '#preguntas'], ['Sucursales', inicio + '#sucursales']];
+const links = [['Servicios', inicio + '#servicios'], ['Ofertas', inicio + '#ofertas'], ['Catálogo', 'catalogo.html', 'catalogo'], ['Academia', 'academia.html', 'academia'], ['Yesenia', inicio + '#sobre'], ['Preguntas', inicio + '#preguntas'], ['Sucursales', inicio + '#sucursales']];
 
 /* header */
 const hdr = $('#hdr');
@@ -55,7 +55,7 @@ if (ft) ft.outerHTML = `<div class="aviso">Cupos limitados: las ofertas web vale
 <footer><div class="wrap">
  <div class="fl"><img src="img/logo/logo.webp" alt="Logo Solo Para Ti, Belleza y Estética" width="120" height="146"><p style="margin-top:12px">Centro de Estética y Belleza en Villa Alemana y San Felipe.</p></div>
  <div><h3>Contacto</h3><ul><li><a href="https://wa.me/${C.whatsapp}">WhatsApp ${esc(C.whatsappVisible)}</a></li><li><a href="${tel}">Llamar ${esc(C.whatsappVisible)}</a></li><li><a href="https://www.instagram.com/${C.instagram}/">Instagram @${esc(C.instagram)}</a></li></ul></div>
- <div><h3>Salón</h3><ul><li><a href="${inicio}#servicios">Servicios</a></li><li><a href="${inicio}#ofertas">Ofertas relámpago</a></li><li><a href="${inicio}#equipo">Nuestro equipo</a></li><li><a href="${inicio}#sucursales">Sucursales</a></li><li><a href="${reservarURL()}">Reservar hora</a></li></ul></div>
+ <div><h3>Salón</h3><ul><li><a href="${inicio}#servicios">Servicios</a></li><li><a href="${inicio}#ofertas">Ofertas relámpago</a></li><li><a href="${inicio}#sobre">Sobre Yesenia</a></li><li><a href="${inicio}#equipo">Trabaja con nosotras</a></li><li><a href="${inicio}#sucursales">Sucursales</a></li><li><a href="${reservarURL()}">Reservar hora</a></li></ul></div>
  <div><h3>Más</h3><ul><li><a href="catalogo.html">Tienda de productos</a></li><li><a href="academia.html">Academia Solo Para Ti</a></li><li><a href="${inicio}#consejos">Consejos de belleza</a></li><li><a href="${inicio}#preguntas">Preguntas frecuentes</a></li></ul></div>
  <small>© ${new Date().getFullYear()} Salón Solo Para Ti</small></div></footer>`;
 document.body.insertAdjacentHTML('beforeend', `<a class="wa" href="https://wa.me/${C.whatsapp}" aria-label="Escríbenos por WhatsApp">${ICON_WA}</a>`);

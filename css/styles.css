@@ -412,3 +412,4 @@ body.con-barra .wa{display:none}
 .carr.promos{align-items:stretch}
 @media(min-width:900px){.carr.promos>*,.carr.mcs>*{flex-basis:calc((100% - 32px)/2.4)}}
 .gift{margin-top:40px}
+#equipo .trabaja{margin-top:0}#equipo .trabaja h2{font-size:clamp(26px,4vw,36px)}

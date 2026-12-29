@@ -1,6 +1,6 @@
 /* inicio.js: secciones de la página principal.
    Portada (video o foto), servicios destacados, "Quiero…", servicios por categoría,
-   carrusel de marcas, "¿Para quién?", equipo, consejos, preguntas y la ventanita de ofertas. */
+   carrusel de marcas, "¿Para quién?", invitación a trabajar con nosotras, consejos, preguntas y la ventanita de ofertas. */
 (() => {
 const U = window.SPTU, C = window.SPT;
 const { $, $$, esc, getJSON, foto, wa, reservaServicio, ICON_WA, cfg, reduce, fail } = U;
@@ -97,17 +97,7 @@ if (mc) getJSON('data/marcas.json').then(list => {
   mc.addEventListener('touchstart', () => mc.classList.toggle('pausa'), { passive: true });
 }).catch(() => { mc.hidden = true; });
 
-/* equipo */
-const eq = $('#equipo-lista');
-if (eq) getJSON('data/equipo.json').then(list => {
-  eq.innerHTML = list.map((m, i) => `<article class="miembro${i === 0 ? ' duena' : ''}">
-    <div class="foto">${foto(m.foto, m.nombre, m.nombre.startsWith('[') ? 'Nuestro equipo' : m.nombre.split(' ')[0])}</div>
-    <div class="in"><span class="nivel">${esc(m.cargo)}</span><h3>${esc(m.nombre)}</h3><p>${esc(m.bio)}</p>
-    ${m.especialidades?.length ? `<div class="chips" aria-label="Especialidades">${m.especialidades.map(s => `<span>${esc(s)}</span>`).join('')}</div>` : ''}
-    <p class="dispo">${esc(m.disponibilidad)}</p>
-    ${m.instagram ? `<a class="ig" href="https://www.instagram.com/${esc(m.instagram)}/">Instagram @${esc(m.instagram)}</a>` : '<span class="nota">Instagram: [INSTAGRAM]</span>'}
-    </div></article>`).join('');
-}).catch(() => fail(eq, 'el equipo'));
+/* invitación a trabajar con nosotras */
 const gb = $('#gift-btn');
 if (gb) gb.href = wa('Hola, quiero comprar una Gift Card digital de Solo Para Ti.');
 const tb = $('#trabaja-btn');
