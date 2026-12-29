@@ -408,8 +408,16 @@ body.con-barra .wa{display:none}
 .cert span{font-size:15px}
 .cu .chips .tipo,.cu .chips .modal{border:0;font-weight:600}
 .modal{background:#EFE6D2;color:#5A4A1E}.modal.on{background:#E3EEF4;color:#1F4A5E}
-.carr.mcs>*{flex-basis:min(86%,360px)}
+
 .carr.promos{align-items:stretch}
-@media(min-width:900px){.carr.promos>*,.carr.mcs>*{flex-basis:calc((100% - 32px)/2.4)}}
+@media(min-width:900px){.carr.promos>*{flex-basis:calc((100% - 32px)/2.4)}}
 .gift{margin-top:40px}
 #equipo .trabaja{margin-top:0}#equipo .trabaja h2{font-size:clamp(26px,4vw,36px)}
+/* carrusel en abanico (Masterclass) */
+.carr.abanico{gap:0;scroll-snap-type:x mandatory;padding-block:18px 40px;scroll-padding-inline:0}
+.carr.abanico>*{flex:0 0 min(64%,340px);scroll-snap-align:center;transform-origin:50% 60%;transition:box-shadow .3s;will-change:transform;position:relative}
+.carr.abanico::before,.carr.abanico::after{content:"";flex:0 0 calc(50% - min(32%,170px))}
+.carr.abanico>.activo{box-shadow:0 18px 40px -18px rgba(122,59,82,.45)}
+.carr.abanico>:not(.activo){cursor:pointer}
+.carr.abanico>:not(.activo) .btn{pointer-events:none}
+@media(min-width:900px){.carr.abanico>*{flex-basis:360px}.carr.abanico::before,.carr.abanico::after{flex-basis:calc(50% - 180px)}}

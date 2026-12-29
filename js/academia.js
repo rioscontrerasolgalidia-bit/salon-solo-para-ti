@@ -17,7 +17,7 @@ const tarjeta = c => `<article class="cu">
 const ce = $('#certificacion-lista'), av = $('#avanzada-lista');
 getJSON('data/cursos.json').then(list => {
   if (ce) ce.innerHTML = list.filter(c => c.seccion === 'certificacion').map(tarjeta).join('') || '<p class="vacio">Pronto nuevos cursos.</p>';
-  if (av) { av.innerHTML = list.filter(c => c.seccion !== 'certificacion').map(tarjeta).join('') || '<p class="vacio">Pronto nuevas fechas.</p>'; window.SPTcarrusel(av); }
+  if (av) { av.innerHTML = list.filter(c => c.seccion !== 'certificacion').map(tarjeta).join('') || '<p class="vacio">Pronto nuevas fechas.</p>'; window.SPTcarrusel(av, { centro: true }); }
 }).catch(() => { if (ce) fail(ce, 'los cursos'); });
 
 const pr = $('#promos');
